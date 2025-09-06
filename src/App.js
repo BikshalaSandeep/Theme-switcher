@@ -1,24 +1,38 @@
-import logo from './logo.svg';
+//import logo from './logo.svg';
+import ReactSwitch from 'react-switch';
 import './App.css';
+import Form from './Form';
+import { createContext, useState } from 'react';
+
+ export const ThemeContext=createContext(null);
+
 
 function App() {
+
+  const[theme,setTheme]=useState("dark");
+
+
+  const toggleTheme=()=>{
+    setTheme((curr)=>(curr === "light" ? "dark" : "light"));
+  };
+
+
+
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ThemeContext.Provider value={{theme,toggleTheme}}>
+
+      <div className='App' id={theme}>
+        <Form />
+        <div className='switch'>
+          <label>{theme ==="light"? "Light mode": "Dark mode"}</label>
+          <ReactSwitch onChange={toggleTheme} checked={theme==="dark"}/>
+
+        </div>
+  
+      </div>
+    
+    </ThemeContext.Provider>
   );
 }
 
