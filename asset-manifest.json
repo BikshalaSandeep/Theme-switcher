@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BikshalaSandeep/Theme-switcher/static/css/main.f964ae3b.css",
+    "main.js": "/BikshalaSandeep/Theme-switcher/static/js/main.d2b205e0.js",
+    "index.html": "/BikshalaSandeep/Theme-switcher/index.html",
+    "main.f964ae3b.css.map": "/BikshalaSandeep/Theme-switcher/static/css/main.f964ae3b.css.map",
+    "main.d2b205e0.js.map": "/BikshalaSandeep/Theme-switcher/static/js/main.d2b205e0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f964ae3b.css",
+    "static/js/main.d2b205e0.js"
+  ]
+}
